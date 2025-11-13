@@ -20,7 +20,7 @@ export function CtaSection() {
               <p className="text-2xl font-bold">
                 <span className="mr-2 text-muted-foreground line-through">De R$97,00</span>
               </p>
-              <p className="text-5xl font-black text-primary">POR R$ 29,00</p>
+              <p className="text-5xl font-black text-primary">POR APENAS</p>
               <p className="text-sm text-muted-foreground">Pagamento único, acesso vitalício.</p>
             </div>
             <Button size="xl" className="w-full group text-lg h-14" style={{backgroundColor: 'hsl(var(--accent))', color: 'hsl(var(--accent-foreground))', boxShadow: '0 4px 20px hsl(var(--accent) / 0.4)'}}>
