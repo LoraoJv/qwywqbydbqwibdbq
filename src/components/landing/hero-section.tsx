@@ -54,8 +54,7 @@ export function HeroSection() {
 
             {/* Subheadline */}
             <p className="text-lg md:text-xl font-light text-center opacity-0 translate-y-6 animate-fade-slide delay-100">
-                +500 Dinâmicas Interativas para aulas mais divertidas, engajadoras e eficazes.<br />
-                <span className="font-semibold">Chega de aulas chatas!</span>
+                Transforme suas aulas com +500 dinâmicas interativas — mais diversão, engajamento e resultados!
             </p>
 
             {/* VSL vertical 9:16 com borda leve */}
