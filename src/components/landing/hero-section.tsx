@@ -1,7 +1,6 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { Button } from "@/components/ui/button";
 
 const purchaseNames = ["João", "Maria", "Ana", "Lucas", "Fernanda", "Ricardo", "Carla"];
 const purchaseCities = ["São Paulo", "Rio de Janeiro", "Curitiba", "Recife", "Belo Horizonte", "Porto Alegre", "Florianópolis"];
@@ -95,7 +94,7 @@ export function HeroSection() {
 
         {/* Botão CTA */}
         <a href="#comprar"
-           className="mt-4 inline-block bg-yellow-400 hover:bg-yellow-500 text-blue-900 font-bold px-10 py-4 rounded-2xl shadow-xl text-lg transition-all transform hover:-translate-y-1 hover:scale-105 hover:shadow-2xl animate-fade-slide delay-400">
+           className="mt-4 inline-block bg-green-600 hover:bg-green-700 text-white font-bold px-10 py-4 rounded-2xl shadow-xl text-lg transition-all transform hover:-translate-y-1 hover:scale-105 hover:shadow-2xl animate-fade-slide delay-400">
           GARANTIR MEU ACESSO AGORA
         </a>
 
