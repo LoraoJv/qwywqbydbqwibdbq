@@ -24,7 +24,7 @@ export function CtaSection() {
               <p className="text-sm text-muted-foreground">Pagamento único, acesso vitalício.</p>
             </div>
             <Button size="xl" className="w-full group text-lg h-14" style={{backgroundColor: 'hsl(var(--accent))', color: 'hsl(var(--accent-foreground))', boxShadow: '0 4px 20px hsl(var(--accent) / 0.4)'}}>
-              COMPRAR AGORA E RECEBER O MATERIAL
+              RECEBER MATERIAL
               <ArrowRight className="ml-2 h-6 w-6 transition-transform duration-300 group-hover:translate-x-1" />
             </Button>
             <div className="text-sm text-muted-foreground flex items-center justify-center gap-2">
