@@ -5,10 +5,12 @@ import { BenefitsSection } from '@/components/landing/benefits-section';
 import { TestimonialsSection } from '@/components/landing/testimonials-section';
 import { CtaSection } from '@/components/landing/cta-section';
 import { FaqSection } from '@/components/landing/faq-section';
+import { NotificationBar } from '@/components/landing/notification-bar';
 
 export default function Home() {
   return (
     <div className="flex flex-col min-h-screen bg-background overflow-x-hidden">
+      <NotificationBar />
       <Header />
       <main className="flex-1">
         <HeroSection />
