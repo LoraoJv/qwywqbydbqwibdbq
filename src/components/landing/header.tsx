@@ -4,9 +4,11 @@ import { ArrowRight } from "lucide-react"
 
 export function Header() {
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-16 max-w-screen-2xl items-center justify-between">
-        <Logo />
+    <header className="sticky top-16 sm:top-0 z-40 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+      <div className="container flex h-16 max-w-screen-2xl items-center justify-center relative">
+        <div className="absolute left-4">
+            <Logo />
+        </div>
         <Button asChild className="hidden sm:flex group bg-green-600 hover:bg-green-700 text-white shadow-lg">
           <a href="#comprar">
             COMPRAR AGORA
