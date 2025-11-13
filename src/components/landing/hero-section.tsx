@@ -1,57 +1,34 @@
-import Image from "next/image"
 import { Button } from "@/components/ui/button"
-import { ArrowRight, PlayCircle } from "lucide-react"
-import { placeholderImages } from "@/lib/placeholder-images"
+import { ArrowRight, Sparkles } from "lucide-react"
 
 export function HeroSection() {
-  const heroImage = placeholderImages.find(p => p.id === 'hero-kids-learning');
-
   return (
-    <section className="relative w-full py-12 md:py-24 lg:py-32 xl:py-40">
+    <section className="relative w-full pt-16 pb-20 md:pt-24 md:pb-28 lg:pt-32 lg:pb-36 bg-gradient-to-br from-purple-100 via-blue-50 to-white">
+       <div className="absolute top-0 left-0 w-full h-full bg-grid-pattern opacity-5" style={{
+        maskImage: 'linear-gradient(to bottom, white, transparent 90%)'
+      }}></div>
       <div className="container px-4 md:px-6 z-10 relative">
-        <div className="grid gap-6 lg:grid-cols-2 lg:gap-16">
-          <div className="flex flex-col justify-center space-y-6">
-            <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm font-medium">
-              Aprendizado Divertido Garantido
-            </div>
-            <h1 className="text-4xl font-black tracking-tighter sm:text-5xl xl:text-6xl/none bg-clip-text text-transparent bg-gradient-to-r from-primary to-blue-800">
-              Transforme o Inglês em uma Aventura para Seu Filho!
+        <div className="flex flex-col items-center justify-center space-y-6 text-center">
+            <h1 className="text-4xl font-black tracking-tighter sm:text-5xl md:text-6xl max-w-3xl bg-clip-text text-transparent bg-gradient-to-r from-blue-700 to-purple-600">
+                Transforme o Inglês em uma Aventura para Seus Alunos
             </h1>
-            <p className="max-w-[600px] text-muted-foreground md:text-xl">
-              Chega de aulas chatas! Com as +500 Dinâmicas Interativas, seu pequeno vai aprender inglês sorrindo, de forma natural e eficaz, sem sair de casa.
+            <p className="max-w-[700px] text-muted-foreground md:text-xl">
+                +500 Dinâmicas Interativas para aulas mais divertidas, engajadoras e eficazes. Chega de aulas chatas!
             </p>
-            <div className="flex flex-col gap-4 sm:flex-row">
-              <Button asChild size="lg" className="group" style={{backgroundColor: 'hsl(var(--accent))', color: 'hsl(var(--accent-foreground))', boxShadow: '0 4px 20px hsl(var(--accent) / 0.4)'}}>
+            <div className="flex flex-col items-center gap-4 w-full max-w-md">
+              <Button asChild size="lg" className="group w-full h-14 text-lg font-bold" style={{backgroundColor: 'hsl(var(--accent))', color: 'hsl(var(--accent-foreground))', boxShadow: '0 6px 25px hsl(var(--accent) / 0.4)'}}>
                 <a href="#comprar">
-                  QUERO ACESSO IMEDIATO
-                  <ArrowRight className="ml-2 h-5 w-5 transition-transform duration-300 group-hover:translate-x-1" />
+                  GARANTIR MEU ACESSO AGORA
+                  <ArrowRight className="ml-2 h-6 w-6 transition-transform duration-300 group-hover:translate-x-1" />
                 </a>
               </Button>
-              <Button asChild variant="outline" size="lg">
-                <a href="#features">
-                  <PlayCircle className="mr-2 h-5 w-5" />
-                  Ver uma demonstração
-                </a>
-              </Button>
+               <div className="flex items-center text-sm font-medium text-purple-700">
+                    <Sparkles className="mr-2 h-4 w-4 fill-purple-400" />
+                    <span>Apenas hoje com acesso <strong>vitalício</strong>!</span>
+                </div>
             </div>
-          </div>
-          <div className="flex items-center justify-center">
-            {heroImage && (
-               <Image
-                src={heroImage.imageUrl}
-                alt={heroImage.description}
-                data-ai-hint={heroImage.imageHint}
-                width={600}
-                height={400}
-                className="mx-auto aspect-video overflow-hidden rounded-xl object-cover sm:w-full lg:order-last lg:aspect-square transform transition-transform duration-500 hover:scale-105"
-              />
-            )}
-          </div>
         </div>
       </div>
-      <div className="absolute top-0 right-0 -z-0 h-full w-full opacity-20 [mask-image:radial-gradient(closest-side,white,transparent)] sm:w-1/2" style={{
-        backgroundImage: 'radial-gradient(circle at 80% 20%, hsl(var(--primary)), transparent 50%)'
-      }}></div>
     </section>
   )
 }
