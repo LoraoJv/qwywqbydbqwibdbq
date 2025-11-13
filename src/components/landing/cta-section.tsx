@@ -23,7 +23,7 @@ export function CtaSection() {
               <p className="text-5xl font-black text-primary">POR APENAS R$29,00</p>
               <p className="text-sm text-muted-foreground">Pagamento único, acesso vitalício.</p>
             </div>
-            <Button size="xl" className="w-full group text-lg h-14 bg-green-600 hover:bg-green-700 text-white shadow-lg" style={{ boxShadow: '0 4px 20px rgba(0, 200, 83, 0.4)'}}>
+            <Button size="xl" className="w-full group text-lg h-14 bg-yellow-400 hover:bg-yellow-500 text-blue-900 shadow-lg" style={{ boxShadow: '0 4px 20px rgba(255, 235, 59, 0.5)'}}>
               RECEBER MATERIAL
               <ArrowRight className="ml-2 h-6 w-6 transition-transform duration-300 group-hover:translate-x-1" />
             </Button>

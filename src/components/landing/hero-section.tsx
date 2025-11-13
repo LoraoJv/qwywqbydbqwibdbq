@@ -69,7 +69,7 @@ export function HeroSection() {
 
         {/* Botão CTA ultra-agressivo com pulso contínuo */}
         <a href="#comprar"
-           className="mt-4 inline-block bg-green-600 hover:bg-green-700 text-white font-bold px-10 py-4 rounded-2xl shadow-xl text-lg transition-all transform hover:-translate-y-1 hover:scale-110 hover:shadow-2xl animate-pulse-cta delay-300">
+           className="mt-4 inline-block bg-yellow-400 hover:bg-yellow-500 text-blue-900 font-bold px-10 py-4 rounded-2xl shadow-xl text-lg transition-all transform hover:-translate-y-1 hover:scale-110 hover:shadow-2xl animate-pulse-cta delay-300">
           GARANTIR MEU ACESSO AGORA
         </a>
 
