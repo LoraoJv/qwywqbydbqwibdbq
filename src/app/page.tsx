@@ -1,3 +1,25 @@
+import { Header } from '@/components/landing/header';
+import { HeroSection } from '@/components/landing/hero-section';
+import { FeaturesSection } from '@/components/landing/features-section';
+import { BenefitsSection } from '@/components/landing/benefits-section';
+import { TestimonialsSection } from '@/components/landing/testimonials-section';
+import { CtaSection } from '@/components/landing/cta-section';
+import { FaqSection } from '@/components/landing/faq-section';
+import { Footer } from '@/components/landing/footer';
+
 export default function Home() {
-  return <></>;
+  return (
+    <div className="flex flex-col min-h-screen bg-background overflow-x-hidden">
+      <Header />
+      <main className="flex-1">
+        <HeroSection />
+        <FeaturesSection />
+        <BenefitsSection />
+        <TestimonialsSection />
+        <CtaSection />
+        <FaqSection />
+      </main>
+      <Footer />
+    </div>
+  );
 }

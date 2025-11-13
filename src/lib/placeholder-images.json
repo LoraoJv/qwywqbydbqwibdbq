@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-kids-learning",
+      "description": "Happy children learning and playing in a colorful environment.",
+      "imageUrl": "https://images.unsplash.com/photo-1599689868384-59cb2b01bb21?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaGlsZHJlbiUyMGxlYXJuaW5nfGVufDB8fHx8MTc2Mjk5NDA0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "children learning"
+    },
+    {
+      "id": "feature-comics",
+      "description": "A colorful comic strip for kids.",
+      "imageUrl": "https://images.unsplash.com/photo-1626513507309-d67e162e0658?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb21pYyUyMGJvb2t8ZW58MHx8fHwxNzYyOTU0OTkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "comic book"
+    },
+    {
+      "id": "feature-activities",
+      "description": "Kids doing arts and crafts.",
+      "imageUrl": "https://images.unsplash.com/photo-1650504148053-ae51b12dc1d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaGlsZCUyMGRyYXdpbmd8ZW58MHx8fHwxNzYyODc2NjQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "child drawing"
+    },
+    {
+      "id": "feature-games",
+      "description": "A child playing an educational game on a tablet.",
+      "imageUrl": "https://images.unsplash.com/photo-1608106055806-e892769d2e5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjaGlsZCUyMHRhYmxldHxlbnwwfHx8fDE3NjI5OTQwNDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "child tablet"
+    },
+    {
+      "id": "feature-music",
+      "description": "Musical notes and happy kids singing.",
+      "imageUrl": "https://images.unsplash.com/photo-1472162072942-cd5147eb3902?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjaGlsZHJlbiUyMHNpbmdpbmd8ZW58MHx8fHwxNzYyOTE1ODI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "children singing"
+    },
+    {
+      "id": "benefits-materials",
+      "description": "A flat lay of colorful educational materials like books, flashcards, and papers.",
+      "imageUrl": "https://images.unsplash.com/photo-1759865088838-06c5e19e62cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZWR1Y2F0aW9uYWwlMjBtYXRlcmlhbHN8ZW58MHx8fHwxNzYyOTk0MDQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "educational materials"
+    }
+  ]
 }
