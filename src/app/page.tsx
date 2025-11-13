@@ -4,6 +4,7 @@ import { BenefitsSection } from '@/components/landing/benefits-section';
 import { TestimonialsSection } from '@/components/landing/testimonials-section';
 import { CtaSection } from '@/components/landing/cta-section';
 import { FaqSection } from '@/components/landing/faq-section';
+import { FeaturesSection } from '@/components/landing/features-section';
 
 export default function Home() {
   return (
@@ -11,6 +12,7 @@ export default function Home() {
       <Header />
       <main className="flex-1">
         <HeroSection />
+        <FeaturesSection />
         <BenefitsSection />
         <TestimonialsSection />
         <CtaSection />
