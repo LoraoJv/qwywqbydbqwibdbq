@@ -7,25 +7,25 @@ const features = [
   {
     icon: <BookOpen className="h-10 w-10 text-primary" />,
     title: "Material Completo em PDF",
-    description: "Histórias curtas e engraçadas que ensinam vocabulário e estruturas de frases de forma leve.",
+    description: "+500 dinâmicas interativas de Inglês organizadas e prontas para usar",
     imageId: "feature-comics"
   },
   {
     icon: <Puzzle className="h-10 w-10 text-primary" />,
-    title: "Atividades Lúdicas",
-    description: "Jogos de recortar, colorir e montar que fixam o conhecimento enquanto a criança se diverte.",
+    title: "Atividades Estruturadas",
+    description: "Todas as atividades organizadas por nível e habilidade linguística",
     imageId: "feature-activities"
   },
   {
     icon: <Gamepad2 className="h-10 w-10 text-primary" />,
-    title: "Jogos Interativos",
-    description: "Desafios e jogos que podem ser usados no computador ou tablet para uma experiência de aprendizado moderna.",
+    title: "Acesso Digital Completo",
+    description: "Acesse por celular, tablet ou computador a qualquer hora",
     imageId: "feature-games"
   },
   {
     icon: <Mic className="h-10 w-10 text-primary" />,
-    title: "Músicas e Cantigas",
-    description: "Canções infantis em inglês para treinar a pronúncia e a audição de uma maneira que as crianças amam.",
+    title: "Pronto para Imprimir",
+    description: "Material formatado para impressão em qualquer tamanho",
     imageId: "feature-music"
   },
 ]
