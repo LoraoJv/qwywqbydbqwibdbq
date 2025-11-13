@@ -49,7 +49,7 @@ export function HeroSection() {
 
             {/* Headline */}
             <h1 className="text-3xl md:text-4xl font-bold text-center leading-tight opacity-0 translate-y-6 animate-fade-slide">
-                Transforme o Inglês em uma Aventura para Seus Alunos
+                Transforme o Inglês em uma Aventura
             </h1>
 
             {/* Subheadline */}
