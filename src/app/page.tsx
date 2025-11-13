@@ -5,7 +5,6 @@ import { BenefitsSection } from '@/components/landing/benefits-section';
 import { TestimonialsSection } from '@/components/landing/testimonials-section';
 import { CtaSection } from '@/components/landing/cta-section';
 import { FaqSection } from '@/components/landing/faq-section';
-import { Footer } from '@/components/landing/footer';
 
 export default function Home() {
   return (
@@ -19,7 +18,6 @@ export default function Home() {
         <CtaSection />
         <FaqSection />
       </main>
-      <Footer />
     </div>
   );
 }
