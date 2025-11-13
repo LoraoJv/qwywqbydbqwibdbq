@@ -8,24 +8,7 @@ const purchaseNames = ["João", "Maria", "Ana", "Lucas", "Fernanda", "Ricardo", 
 const purchaseCities = ["São Paulo", "Rio de Janeiro", "Curitiba", "Recife", "Belo Horizonte", "Porto Alegre", "Florianópolis"];
 
 export function HeroSection() {
-  const [time, setTime] = useState('02:00:00');
   const [notification, setNotification] = useState({ text: '', visible: false });
-
-  // Countdown Timer Logic
-  useEffect(() => {
-    let countdownTime = 2 * 60 * 60; // 2 hours in seconds
-    const intervalId = setInterval(() => {
-      if (countdownTime > 0) {
-        countdownTime--;
-      }
-      const h = String(Math.floor(countdownTime / 3600)).padStart(2, "0");
-      const m = String(Math.floor((countdownTime % 3600) / 60)).padStart(2, "0");
-      const s = String(countdownTime % 60).padStart(2, "0");
-      setTime(`${h}:${m}:${s}`);
-    }, 1000);
-
-    return () => clearInterval(intervalId);
-  }, []);
 
   // Purchase Notification Logic
   useEffect(() => {
@@ -87,13 +70,8 @@ export function HeroSection() {
             <span className="font-semibold"> Chega de aulas chatas!</span>
           </p>
 
-          {/* Contador */}
-          <div className="text-xl font-semibold bg-white/20 py-3 px-5 rounded-xl inline-block">
-            ⏰ Oferta expira em <span>{time}</span>
-          </div>
-
           {/* CTA */}
-          <div>
+          <div className="pt-4">
             <Button
               asChild
               size="lg"
