@@ -5,7 +5,6 @@ import { TestimonialsSection } from '@/components/landing/testimonials-section';
 import { CtaSection } from '@/components/landing/cta-section';
 import { FaqSection } from '@/components/landing/faq-section';
 import { FeaturesSection } from '@/components/landing/features-section';
-import { IncludedItemsSection } from '@/components/landing/included-items-section';
 
 export default function Home() {
   return (
@@ -15,7 +14,6 @@ export default function Home() {
         <HeroSection />
         <FeaturesSection />
         <BenefitsSection />
-        <IncludedItemsSection />
         <TestimonialsSection />
         <CtaSection />
         <FaqSection />
