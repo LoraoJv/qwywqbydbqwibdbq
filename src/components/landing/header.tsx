@@ -25,10 +25,10 @@ export function Header() {
       { 'shadow-lg': isScrolled }
     )}>
       <div className="flex flex-col items-center justify-center gap-3">
-        <CountdownTimer />
         <div className="container flex h-auto max-w-screen-2xl items-center justify-center py-3">
           <Logo />
         </div>
+        <CountdownTimer />
       </div>
     </header>
   )

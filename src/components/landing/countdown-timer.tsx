@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react';
 import { cn } from '@/lib/utils';
 
 export function CountdownTimer() {
-  const [timeLeft, setTimeLeft] = useState(2 * 60 * 60); // 2 hours in seconds
+  const [timeLeft, setTimeLeft] = useState(5820); // 1 hour and 37 minutes in seconds
 
   useEffect(() => {
     if (timeLeft <= 0) return;
