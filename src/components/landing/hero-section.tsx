@@ -7,24 +7,7 @@ const purchaseNames = ["João", "Maria", "Ana", "Lucas", "Fernanda", "Ricardo", 
 const purchaseCities = ["São Paulo", "Rio de Janeiro", "Curitiba", "Recife", "Belo Horizonte", "Porto Alegre", "Florianópolis"];
 
 export function HeroSection() {
-  const [timeLeft, setTimeLeft] = useState(2 * 60 * 60);
   const [notification, setNotification] = useState({ text: '', visible: false });
-
-  // Countdown Logic
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setTimeLeft(prevTime => (prevTime > 0 ? prevTime - 1 : 0));
-    }, 1000);
-
-    return () => clearInterval(timer);
-  }, []);
-
-  const formatTime = (seconds: number) => {
-    const h = String(Math.floor(seconds / 3600)).padStart(2, "0");
-    const m = String(Math.floor((seconds % 3600) / 60)).padStart(2, "0");
-    const s = String(seconds % 60).padStart(2, "0");
-    return `${h}:${m}:${s}`;
-  };
 
   // Purchase Notification Logic
   useEffect(() => {
@@ -50,30 +33,8 @@ export function HeroSection() {
     };
   }, []);
 
-    // Countdown scroll animation
-    useEffect(() => {
-        const fixedCountdown = document.getElementById("fixed-countdown");
-        if (!fixedCountdown) return;
-
-        const handleScroll = () => {
-            if (window.scrollY > 50) {
-                fixedCountdown.classList.add("shadow-lg");
-            } else {
-                fixedCountdown.classList.remove("shadow-lg");
-            }
-        };
-
-        window.addEventListener("scroll", handleScroll);
-        return () => window.removeEventListener("scroll", handleScroll);
-    }, []);
-
   return (
     <section className="relative w-full min-h-screen bg-gradient-to-br from-blue-800 via-blue-700 to-blue-600 flex flex-col items-center justify-center px-6 py-12 text-white overflow-hidden">
-        {/* Contador fixo discreto */}
-        <div id="fixed-countdown" className="fixed top-4 left-1/2 -translate-x-1/2 w-auto px-6 py-2 bg-blue-900/80 text-white font-sans font-semibold rounded-full shadow-md z-50 transition-all duration-300">
-            ⏰ Oferta expira em <span>{formatTime(timeLeft)}</span>
-        </div>
-
         {/* Notificações discretas */}
         {notification.visible && (
             <div className="fixed bottom-6 left-6 bg-white/10 backdrop-blur-md text-sm text-white px-4 py-2 rounded-lg shadow-md opacity-0 transform translate-x-6 transition-all duration-500 animate-fade-slide-in">
