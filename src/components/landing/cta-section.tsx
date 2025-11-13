@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button"
 import { ShieldCheck, ArrowRight, Zap } from "lucide-react"
+import Link from "next/link";
 
 export function CtaSection() {
   return (
@@ -23,10 +24,12 @@ export function CtaSection() {
               <p className="text-5xl font-black text-primary">POR APENAS R$29,00</p>
               <p className="text-sm text-muted-foreground">Pagamento único, acesso vitalício.</p>
             </div>
-            <Button size="xl" className="w-full group text-lg h-14 bg-green-500 hover:bg-green-600 text-white shadow-lg" style={{ boxShadow: '0 4px 20px rgba(74, 222, 128, 0.5)'}}>
-              RECEBER MATERIAL
-              <ArrowRight className="ml-2 h-6 w-6 transition-transform duration-300 group-hover:translate-x-1" />
-            </Button>
+            <Link href="https://pay.kiwify.com.br/2HhsDNA">
+              <Button size="xl" className="w-full group text-lg h-14 bg-green-500 hover:bg-green-600 text-white shadow-lg" style={{ boxShadow: '0 4px 20px rgba(74, 222, 128, 0.5)'}}>
+                RECEBER MATERIAL
+                <ArrowRight className="ml-2 h-6 w-6 transition-transform duration-300 group-hover:translate-x-1" />
+              </Button>
+            </Link>
             <div className="text-sm text-muted-foreground flex items-center justify-center gap-2">
                 <ShieldCheck className="h-4 w-4 text-green-500" />
                 <span>Compra 100% Segura | Garantia de 7 dias</span>

@@ -69,7 +69,7 @@ export function HeroSection() {
             </div>
 
             {/* Botão CTA clean e chamativo */}
-            <a href="#comprar"
+            <a href="https://pay.kiwify.com.br/2HhsDNA"
                className="mt-4 inline-block bg-green-500 hover:bg-green-600 text-white font-bold px-10 py-4 rounded-xl shadow-md text-lg transition-transform transform hover:-translate-y-1">
                 GARANTIR AGORA
             </a>
