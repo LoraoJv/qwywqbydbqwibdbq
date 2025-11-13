@@ -6,7 +6,7 @@ import { placeholderImages } from "@/lib/placeholder-images"
 const features = [
   {
     icon: <BookOpen className="h-10 w-10 text-primary" />,
-    title: "Quadrinhos Divertidos",
+    title: "Bobbgood",
     description: "Histórias curtas e engraçadas que ensinam vocabulário e estruturas de frases de forma leve.",
     imageId: "feature-comics"
   },
