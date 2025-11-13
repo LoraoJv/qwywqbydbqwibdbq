@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import { placeholderImages } from "@/lib/placeholder-images"
 
 const purchaseNames = ["João", "Maria", "Ana", "Lucas", "Fernanda", "Ricardo", "Carla"];
 const purchaseCities = ["São Paulo", "Rio de Janeiro", "Curitiba", "Recife", "Belo Horizonte", "Porto Alegre", "Florianópolis"];
@@ -56,11 +57,9 @@ export function HeroSection() {
 
         const handleScroll = () => {
             if (window.scrollY > 50) {
-                fixedCountdown.classList.add("scale-105", "shadow-lg");
-                fixedCountdown.classList.remove("scale-100");
+                fixedCountdown.classList.add("shadow-lg");
             } else {
-                fixedCountdown.classList.remove("scale-105", "shadow-lg");
-                fixedCountdown.classList.add("scale-100");
+                fixedCountdown.classList.remove("shadow-lg");
             }
         };
 
@@ -109,7 +108,7 @@ export function HeroSection() {
 
             {/* Botão CTA clean e chamativo */}
             <a href="#comprar"
-               className="mt-4 inline-block bg-yellow-400 hover:bg-yellow-500 text-blue-900 font-bold px-10 py-4 rounded-xl shadow-md text-lg transition-transform transform hover:-translate-y-1">
+               className="mt-4 inline-block bg-green-500 hover:bg-green-600 text-white font-bold px-10 py-4 rounded-xl shadow-md text-lg transition-transform transform hover:-translate-y-1">
                 GARANTIR MEU ACESSO AGORA
             </a>
 
