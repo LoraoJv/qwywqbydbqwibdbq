@@ -7,26 +7,6 @@ const purchaseCities = ["São Paulo", "Rio de Janeiro", "Curitiba", "Recife", "B
 
 export function HeroSection() {
   const [notification, setNotification] = useState({ text: '', visible: false });
-  const [timeLeft, setTimeLeft] = useState('02:00:00');
-
-  // Countdown Timer Logic
-  useEffect(() => {
-    let countdownTime = 2 * 60 * 60;
-    const intervalId = setInterval(() => {
-      if (countdownTime > 0) {
-        countdownTime--;
-        const h = String(Math.floor(countdownTime / 3600)).padStart(2, "0");
-        const m = String(Math.floor((countdownTime % 3600) / 60)).padStart(2, "0");
-        const s = String(countdownTime % 60).padStart(2, "0");
-        setTimeLeft(`${h}:${m}:${s}`);
-      } else {
-        clearInterval(intervalId);
-      }
-    }, 1000);
-
-    return () => clearInterval(intervalId);
-  }, []);
-
 
   // Purchase Notification Logic
   useEffect(() => {
@@ -80,16 +60,11 @@ export function HeroSection() {
         <div className="w-full max-w-xs aspect-[9/16] rounded-2xl overflow-hidden border-4 border-white/20 shadow-lg opacity-0 translate-y-8 animate-fade-slide delay-200 hover:scale-105 transition-transform duration-500">
           <iframe
             className="w-full h-full"
-            src="https://b-vz-8aee0569-bc3.tv.pandavideo.com.br/3c16c8e1-6a29-4d80-994b-0b5701bb3c20/playlist.m3u8"
+            src="https://b-vz-8aee0569-bc3.tv.pandavideo.com.br/3c16c8e1-6a29-4d80-994b-0b5701bb3c20/playlist.m3u84"
             title="VSL - +500 Dinâmicas Interativas de Inglês"
             frameBorder="0"
             allowFullScreen>
           </iframe>
-        </div>
-
-        {/* Contador regressivo */}
-        <div className="text-xl font-semibold bg-white/20 py-2 px-6 rounded-xl inline-block opacity-0 translate-y-8 animate-fade-slide delay-300 hover:scale-105 transition-transform duration-500">
-          ⏰ Oferta expira em <span id="time">{timeLeft}</span>
         </div>
 
         {/* Botão CTA */}
