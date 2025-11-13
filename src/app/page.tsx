@@ -11,15 +11,17 @@ export default function Home() {
   return (
     <div className="flex flex-col min-h-screen bg-background overflow-x-hidden">
       <NotificationBar />
-      <Header />
-      <main className="flex-1">
-        <HeroSection />
-        <FeaturesSection />
-        <BenefitsSection />
-        <TestimonialsSection />
-        <CtaSection />
-        <FaqSection />
-      </main>
+      <div className="pt-12">
+        <Header />
+        <main className="flex-1">
+          <HeroSection />
+          <FeaturesSection />
+          <BenefitsSection />
+          <TestimonialsSection />
+          <CtaSection />
+          <FaqSection />
+        </main>
+      </div>
     </div>
   );
 }
