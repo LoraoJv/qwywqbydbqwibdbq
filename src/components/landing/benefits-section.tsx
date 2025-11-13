@@ -1,55 +1,59 @@
-import { CheckCircle2 } from "lucide-react";
-import Image from "next/image";
-import { Card, CardContent } from "@/components/ui/card";
-import { placeholderImages } from "@/lib/placeholder-images";
+import { Users, Check, RefreshCw, Gamepad2 } from "lucide-react";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
-const benefitsList = [
-  { text: "+500 Dinâmicas e Atividades prontas para usar." },
-  { text: "Material em PDF de alta qualidade para impressão." },
-  { text: "Separação por temas: cores, animais, família, etc." },
-  { text: "Acesso vitalício para usar quando e como quiser." },
-  { text: "BÔNUS #1: E-book com Músicas Infantis em Inglês." },
-  { text: "BÔNUS #2: Guia para Pais: como criar um ambiente bilíngue." },
-  { text: "BÔNUS #3: Pacote de Flashcards Imprimíveis." },
+const benefits = [
+  {
+    icon: <Users className="h-8 w-8 text-white" />,
+    title: "Para Todas as Idades",
+    description: "Atividades adaptadas desde educação infantil até ensino médio",
+  },
+  {
+    icon: <Check className="h-8 w-8 text-white" />,
+    title: "Metodologia Comunicativa",
+    description: "Dinâmicas focadas na comunicação real e prática do idioma",
+  },
+  {
+    icon: <RefreshCw className="h-8 w-8 text-white" />,
+    title: "Atualizações Mensais",
+    description: "Novas dinâmicas adicionadas todo mês sem custo extra",
+  },
+  {
+    icon: <Gamepad2 className="h-8 w-8 text-white" />,
+    title: "Aprendizado Divertido",
+    description: "Metodologia lúdica que engaja e motiva os alunos",
+  },
 ];
-
-const benefitsImage = placeholderImages.find(p => p.id === 'benefits-materials');
 
 export function BenefitsSection() {
   return (
-    <section id="materials" className="w-full py-12 md:py-24 lg:py-32 bg-secondary">
+    <section id="benefits" className="w-full py-12 md:py-24 lg:py-32 bg-secondary">
       <div className="container px-4 md:px-6">
-        <Card className="w-full max-w-6xl mx-auto shadow-lg overflow-hidden">
-            <div className="grid md:grid-cols-2">
-                <div className="p-8 md:p-12 lg:p-16 space-y-6">
-                    <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
-                        O que Você Leva ao Adquirir o Pacote Completo Hoje:
-                    </h2>
-                    <p className="text-muted-foreground md:text-xl">
-                        Um investimento único para um desenvolvimento contínuo. Veja tudo que está incluso no seu acesso:
-                    </p>
-                    <ul className="space-y-4">
-                        {benefitsList.map((benefit, index) => (
-                        <li key={index} className="flex items-start">
-                            <CheckCircle2 className="h-6 w-6 text-green-500 mr-3 mt-1 flex-shrink-0" />
-                            <span className="text-lg text-foreground/90">{benefit.text}</span>
-                        </li>
-                        ))}
-                    </ul>
+        <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
+            Benefícios Exclusivos
+          </h2>
+          <div className="w-24 h-1 bg-gradient-to-r from-primary to-green-500 rounded-full" />
+        </div>
+        <div className="mx-auto grid max-w-5xl items-start gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          {benefits.map((benefit, index) => (
+            <Card
+              key={index}
+              className="flex flex-col items-center text-center p-6 bg-card rounded-xl shadow-md transition-all duration-300 hover:scale-105 hover:shadow-xl"
+            >
+              <CardHeader className="p-0 mb-4">
+                <div className="bg-green-500 rounded-full p-4 w-16 h-16 flex items-center justify-center">
+                  {benefit.icon}
                 </div>
-                <div className="relative min-h-[300px] md:min-h-0">
-                    {benefitsImage && (
-                        <Image
-                            src={benefitsImage.imageUrl}
-                            alt={benefitsImage.description}
-                            fill
-                            className="object-cover"
-                            data-ai-hint={benefitsImage.imageHint}
-                        />
-                    )}
-                </div>
-            </div>
-        </Card>
+              </CardHeader>
+              <CardTitle className="mb-2 text-lg font-bold">{benefit.title}</CardTitle>
+              <CardContent className="p-0">
+                <p className="text-sm text-muted-foreground">
+                  {benefit.description}
+                </p>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
       </div>
     </section>
   );
