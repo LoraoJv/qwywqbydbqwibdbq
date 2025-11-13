@@ -1,7 +1,6 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { placeholderImages } from "@/lib/placeholder-images"
 
 const purchaseNames = ["João", "Maria", "Ana", "Lucas", "Fernanda", "Ricardo", "Carla"];
 const purchaseCities = ["São Paulo", "Rio de Janeiro", "Curitiba", "Recife", "Belo Horizonte", "Porto Alegre", "Florianópolis"];
@@ -19,9 +18,10 @@ export function HeroSection() {
         visible: true,
       });
 
+      // Hide after 5 seconds
       setTimeout(() => {
         setNotification(prev => ({ ...prev, visible: false }));
-      }, 5000); // Hide after 5 seconds
+      }, 5000); 
     };
 
     const initialDelay = setTimeout(showNotification, 5000); // First notification after 5s
@@ -33,11 +33,13 @@ export function HeroSection() {
     };
   }, []);
 
+
   return (
     <section className="relative w-full min-h-screen bg-gradient-to-br from-blue-800 via-blue-700 to-blue-600 flex flex-col items-center justify-center px-6 py-12 text-white overflow-hidden">
+        
         {/* Notificações discretas */}
         {notification.visible && (
-            <div className="fixed bottom-6 left-6 bg-white/10 backdrop-blur-md text-sm text-white px-4 py-2 rounded-lg shadow-md opacity-0 transform translate-x-6 transition-all duration-500 animate-fade-slide-in">
+            <div className="fixed bottom-6 left-6 bg-white/10 backdrop-blur-md text-sm text-white px-4 py-2 rounded-lg shadow-md animate-fade-slide-in">
                 🎉 {notification.text}
             </div>
         )}
