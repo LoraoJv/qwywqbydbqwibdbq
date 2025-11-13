@@ -24,9 +24,11 @@ export function Header() {
       "sticky top-0 z-40 w-full bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 transition-shadow duration-300",
       { 'shadow-lg': isScrolled }
     )}>
-      <div className="container flex h-auto max-w-screen-2xl flex-col items-center justify-center gap-3 py-3">
-        <Logo />
+      <div className="flex flex-col items-center justify-center gap-3">
         <CountdownTimer />
+        <div className="container flex h-auto max-w-screen-2xl items-center justify-center py-3">
+          <Logo />
+        </div>
       </div>
     </header>
   )

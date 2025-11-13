@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import { cn } from '@/lib/utils';
 
 export function CountdownTimer() {
   const [timeLeft, setTimeLeft] = useState(2 * 60 * 60); // 2 hours in seconds
@@ -23,8 +24,11 @@ export function CountdownTimer() {
   };
 
   return (
-    <div className="bg-blue-800 text-white font-semibold text-center py-2 px-6 rounded-lg shadow-md">
-      <span>⏰ Oferta expira em {formatTime(timeLeft)}</span>
+    <div className={cn(
+        "bg-primary text-primary-foreground font-semibold text-center py-2 w-full",
+        "font-body"
+    )}>
+      <span>Oferta expira em {formatTime(timeLeft)}</span>
     </div>
   );
 }
