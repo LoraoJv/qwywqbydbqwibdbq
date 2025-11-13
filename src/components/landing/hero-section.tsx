@@ -52,7 +52,7 @@ export function HeroSection() {
           <div className="aspect-video rounded-2xl overflow-hidden border-4 border-white/30 shadow-lg">
             <iframe
               className="w-full h-full"
-              src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+              src="https://b-vz-8aee0569-bc3.tv.pandavideo.com.br/3c16c8e1-6a29-4d80-994b-0b5701bb3c20/playlist.m3u8"
               title="VSL - +500 Dinâmicas Interativas de Inglês"
               frameBorder="0"
               allowFullScreen>
